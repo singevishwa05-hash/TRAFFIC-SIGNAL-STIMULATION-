@@ -1,0 +1,6 @@
+{
+  "name": "SignalThread — Java Traffic Signal Simulation & Code Tracker",
+  "description": "Interactive Java multithreading traffic signal simulator with live junction visualization, thread state monitoring, and line-by-line Java code execution tracking.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
